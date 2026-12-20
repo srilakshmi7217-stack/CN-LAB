@@ -1,0 +1,183 @@
+C:\Users\Sri Lakshmi>ipconfig
+
+Windows IP Configuration
+
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::f4b9:6135:9b84:923d%14
+   IPv4 Address. . . . . . . . . . . : 10.10.8.53
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . : 10.10.0.1
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::7a:170:c677:530a%35
+   IPv4 Address. . . . . . . . . . . : 192.168.144.1
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+
+C:\Users\Sri Lakshmi>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-96K038SO
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9
+   Physical Address. . . . . . . . . : 00-FF-EC-7A-DE-D8
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 9C-65-EB-0A-E9-E9
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 9E-65-EB-0A-E9-E8
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Intel(R) Wi-Fi 6E AX211 160MHz
+   Physical Address. . . . . . . . . : 9C-65-EB-0A-E9-E8
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::f4b9:6135:9b84:923d%14(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.10.8.53(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Lease Obtained. . . . . . . . . . : 20 December 2026 18:11:53
+   Lease Expires . . . . . . . . . . : 21 December 2026 00:12:53
+   Default Gateway . . . . . . . . . : 10.10.0.1
+   DHCP Server . . . . . . . . . . . : 10.10.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 110913003
+   DHCPv6 Client DUID. . . . . . . . : 00-01-01-00-31-C9-E8-40-00-E0-7D-39-2F-4B
+   DNS Servers . . . . . . . . . . . : 119.235.48.3
+                                       119.235.48.2
+                                       8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-15-5D-44-E8-5F
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::7a:170:c677:530a%35(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.144.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 587208029
+   DHCPv6 Client DUID. . . . . . . . : 00-01-01-00-31-C9-E8-40-00-E0-7D-39-2F-4B
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\Sri Lakshmi>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\Sri Lakshmi>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\Sri Lakshmi>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Request timed out.
+Reply from 8.8.8.8: bytes=32 time=18ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=17ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=108ms TTL=116
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 17ms, Maximum = 108ms, Average = 47ms
+
+C:\Users\Sri Lakshmi>nslookup google.com
+Server:  ns2.dvpl.in
+Address:  119.235.48.3
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:1015::65
+          2404:6800:4000:1015::66
+          2404:6800:4000:1015::8a
+          2404:6800:4000:1015::64
+          142.251.126.113
+          142.251.126.102
+          142.251.126.101
+          142.251.126.100
+          142.251.126.138
+          142.251.126.139
+
+
+C:\Users\Sri Lakshmi>tracert google.com
+
+Tracing route to google.com [142.251.126.100]
+over a maximum of 30 hops:
+
+  1    18 ms     3 ms     3 ms  10.10.0.1
+  2     4 ms     4 ms     8 ms  53.235.119.static-hyd.dvpl [119.235.53.129]
+  3     8 ms     5 ms     *     static-1.151.194.14-tataidc.co.in [14.194.151.1]
+  4     *        *        *     Request timed out.
+  5    21 ms    18 ms    15 ms  10.129.226.222
+  6    28 ms     *        *     10.129.21.42
+  7    23 ms    17 ms    17 ms  72.14.210.20
+  8    25 ms    18 ms    18 ms  cn-in-f100.1e100.net [142.251.126.100]
+
+Trace complete.
+
+C:\Users\Sri Lakshmi>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+9C-65-EB-0A-E9-E8   \Device\Tcpip_{C08A45E0-6274-4F46-A14B-3494905A26A3}
+00-FF-EC-7A-DE-D8   Media disconnected
+
+C:\Users\Sri Lakshmi>
